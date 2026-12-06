@@ -1,0 +1,8 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme._5SPAM_C_241084_GRACE_PRAKTIKUM4" parent="Theme.AppCompat.DayNight.DarkActionBar">
+        <!-- Customize your dark theme here. -->
+    </style>
+
+    <style name="Theme._5SPAM_C_241084_GRACE_PRAKTIKUM4" parent="Base.Theme._5SPAM_C_241084_GRACE_PRAKTIKUM4" />
+</resources>

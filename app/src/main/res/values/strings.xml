@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">5SPAM_C_241084_GRACE_PRAKTIKUM4</string>
+    <string name="judul_tambah_data">Tambah Data</string>
+    <string name="hint_nim">NIM</string>
+    <string name="hint_nama">Nama</string>
+    <string name="hint_alamat">Alamat</string>
+    <string name="hint_jurusan">Jurusan</string>
+    <string name="hint_nomor_hp">Nomor HP</string>
+    <string name="btn_simpan">Simpan</string>
+    <string name="btn_batal">Batal</string>
+</resources>
